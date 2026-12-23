@@ -438,6 +438,19 @@ skills:
       - Cisco pyATS Health Check
     status: stable
 
+  - id: network-setup
+    source: Garrett Masters (G Talks Tech)
+    title: Network Setup
+    summary: Builds a device inventory by following CDP and LLDP neighbors from one device, tests read-only logins, and reports what an account cannot read.
+    url: https://github.com/GTalksTech/netops-skills/tree/main/plugins/network-ops/skills/network-setup
+    skill_url: https://github.com/GTalksTech/netops-skills/blob/main/plugins/network-ops/skills/network-setup/SKILL.md
+    category: network
+    tags: [discovery, inventory, onboarding, lldp]
+    vendors:
+      - Cisco IOS/IOS-XE
+      - Fortinet FortiGate
+    status: beta
+
   - id: network-state-collection
     source: Itential
     title: Network State Collection

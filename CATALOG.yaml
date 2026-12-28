@@ -437,6 +437,9 @@ skills:
     vendors:
       - Cisco IOS/IOS-XE
       - Fortinet FortiGate
+      - Arista EOS
+      - Check Point Gaia
+      - Extreme EXOS
     status: beta
 
   - id: network-health-verification

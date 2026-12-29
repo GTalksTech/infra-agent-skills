@@ -450,7 +450,7 @@ skills:
       - Cisco IOS-XE
       - Fortinet FortiGate
       - Check Point Gaia
-    status: draft
+    status: stable
 
   - id: network-state-collection
     source: Itential

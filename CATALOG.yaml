@@ -426,6 +426,19 @@ skills:
       - Aruba ClearPass Policy Manager
     status: stable
 
+  - id: network-diagram
+    source: Garrett Masters (G Talks Tech)
+    title: Network Diagram
+    summary: Draws an editable draw.io diagram with physical, VLAN and subnet pages from saved show output or a spreadsheet of links.
+    url: https://github.com/GTalksTech/netops-skills/tree/main/plugins/network-ops/skills/network-diagram
+    skill_url: https://github.com/GTalksTech/netops-skills/blob/main/plugins/network-ops/skills/network-diagram/SKILL.md
+    category: network
+    tags: [diagram, topology, drawio, documentation]
+    vendors:
+      - Cisco IOS/IOS-XE
+      - Fortinet FortiGate
+    status: beta
+
   - id: network-health-check
     source: Garrett Masters (G Talks Tech)
     title: Network Health Check
@@ -453,6 +466,22 @@ skills:
     vendors:
       - Cisco pyATS Health Check
     status: stable
+
+  - id: network-snapshot
+    source: Garrett Masters (G Talks Tech)
+    title: Network Snapshot
+    summary: Takes read-only snapshots of network devices over SSH, saves configs and stable state to Git, and explains what changed between runs.
+    url: https://github.com/GTalksTech/netops-skills/tree/main/plugins/network-ops/skills/network-snapshot
+    skill_url: https://github.com/GTalksTech/netops-skills/blob/main/plugins/network-ops/skills/network-snapshot/SKILL.md
+    category: network
+    tags: [snapshot, config-backup, change-detection, git]
+    vendors:
+      - Cisco IOS/IOS-XE
+      - Fortinet FortiGate
+      - Arista EOS
+      - Check Point Gaia
+      - Extreme EXOS
+    status: beta
 
   - id: network-state-collection
     source: Itential

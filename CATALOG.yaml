@@ -426,6 +426,35 @@ skills:
       - Aruba ClearPass Policy Manager
     status: stable
 
+  - id: network-diagram
+    source: Garrett Masters (G Talks Tech)
+    title: Network Diagram
+    summary: Draws an editable draw.io diagram with physical, VLAN and subnet pages from saved show output or a spreadsheet of links.
+    url: https://github.com/GTalksTech/netops-skills/tree/main/plugins/network-ops/skills/network-diagram
+    skill_url: https://github.com/GTalksTech/netops-skills/blob/main/plugins/network-ops/skills/network-diagram/SKILL.md
+    category: network
+    tags: [diagram, topology, drawio, documentation]
+    vendors:
+      - Cisco IOS/IOS-XE
+      - Fortinet FortiGate
+    status: beta
+
+  - id: network-health-check
+    source: Garrett Masters (G Talks Tech)
+    title: Network Health Check
+    summary: Checks hardware, redundancy, routing, links, spanning tree and logs, read-only, and reports findings worst first with evidence.
+    url: https://github.com/GTalksTech/netops-skills/tree/main/plugins/network-ops/skills/network-health-check
+    skill_url: https://github.com/GTalksTech/netops-skills/blob/main/plugins/network-ops/skills/network-health-check/SKILL.md
+    category: network
+    tags: [health-check, troubleshooting, routing, spanning-tree]
+    vendors:
+      - Cisco IOS/IOS-XE
+      - Fortinet FortiGate
+      - Arista EOS
+      - Check Point Gaia
+      - Extreme EXOS
+    status: beta
+
   - id: network-health-verification
     source: Itential
     title: Network Health Verification
@@ -452,6 +481,22 @@ skills:
       - Check Point Gaia
     status: stable
 
+  - id: network-snapshot
+    source: Garrett Masters (G Talks Tech)
+    title: Network Snapshot
+    summary: Takes read-only snapshots of network devices over SSH, saves configs and stable state to Git, and explains what changed between runs.
+    url: https://github.com/GTalksTech/netops-skills/tree/main/plugins/network-ops/skills/network-snapshot
+    skill_url: https://github.com/GTalksTech/netops-skills/blob/main/plugins/network-ops/skills/network-snapshot/SKILL.md
+    category: network
+    tags: [snapshot, config-backup, change-detection, git]
+    vendors:
+      - Cisco IOS/IOS-XE
+      - Fortinet FortiGate
+      - Arista EOS
+      - Check Point Gaia
+      - Extreme EXOS
+    status: beta
+
   - id: network-state-collection
     source: Itential
     title: Network State Collection
@@ -471,6 +516,19 @@ skills:
       - AWS network (MCP server)
       - Azure network (CLI)
     status: stable
+
+  - id: network-vuln-scan
+    source: Garrett Masters (G Talks Tech)
+    title: Network Vulnerability Scan
+    summary: Matches device software versions to published CVEs, checks whether the affected feature is on, and ranks what to patch first.
+    url: https://github.com/GTalksTech/netops-skills/tree/main/plugins/network-ops/skills/network-vuln-scan
+    skill_url: https://github.com/GTalksTech/netops-skills/blob/main/plugins/network-ops/skills/network-vuln-scan/SKILL.md
+    category: security
+    tags: [vulnerabilities, cve, patching, kev]
+    vendors:
+      - Cisco IOS/IOS-XE
+      - Fortinet FortiGate
+    status: draft
 
   - id: notifications
     source: Itential
